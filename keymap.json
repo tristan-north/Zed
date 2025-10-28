@@ -47,5 +47,11 @@
     "bindings": {
       "ctrl-enter": "editor::NewlineBelow"
     }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-r": "task::Rerun"
+    }
   }
 ]
